@@ -1,0 +1,42 @@
+{
+  "_about": "Rules the checkers apply. kind=limit: the platform's input box or display cuts here. kind=advice: what practitioners recommend; not a platform rule. Every rule names where it comes from; checked 2026-12-07. Platforms change these without notice: when a check disagrees with what the app shows, trust the app and open an issue.",
+  "xiaohongshu": {
+    "title_max": {"value": 20, "kind": "limit", "note": "Title box takes 20 characters; emoji and punctuation count.", "source": "https://juejin.cn/post/7699330067235274752"},
+    "title_ideal_max": {"value": 15, "kind": "advice", "note": "About 15 characters shows in full in the two-column feed.", "source": "https://xueyuan.yixiaoer.cn/article/27790"},
+    "body_max": {"value": 1000, "kind": "limit", "note": "Body box takes 1,000 characters, #topics included.", "source": "https://xueyuan.yixiaoer.cn/article/29829"},
+    "keyword_in_first": {"value": 100, "kind": "advice", "note": "Put the search word in the title and again early in the body: search matches title, body and topics.", "source": "https://juejin.cn/post/7699330067235274752"},
+    "topics_min": {"value": 3, "kind": "advice", "note": "3 to 5 topic tags that people actually search.", "source": "https://juejin.cn/post/7699330067235274752"},
+    "topics_max": {"value": 10, "kind": "advice", "note": "More tags read as stuffing and eat the 1,000 characters.", "source": "https://juejin.cn/post/7699330067235274752"}
+  },
+  "douyin": {
+    "video_title_max": {"value": 30, "kind": "limit", "note": "Video title box on the web creator centre takes 30 characters.", "source": "https://www.yunsuofabu.com/platform/douyin.html"},
+    "image_title_max": {"value": 20, "kind": "limit", "note": "Image-post title takes 20 characters.", "source": "https://www.publishport.app/zh/blog/douyin-image-post-auto-publish/"},
+    "description_max": {"value": 1000, "kind": "limit", "note": "Description takes 1,000 characters, #topics included.", "source": "https://www.publishport.app/zh/blog/douyin-image-post-auto-publish/"},
+    "hook_chars": {"value": 15, "kind": "advice", "note": "Say the search word in the first sentence of the voice-over (about the first 3 seconds): Douyin search reads speech and on-screen text.", "source": "https://www.webziv.com/archives/67319.html"},
+    "topics_max": {"value": 5, "kind": "advice", "note": "3 to 5 topics; one should be the exact search word.", "source": "https://www.yunsuofabu.com/platform/douyin.html"}
+  },
+  "wechat": {
+    "title_max": {"value": 64, "kind": "limit", "note": "Article title box takes 64 characters.", "source": "https://yiban.io/blog/217"},
+    "title_search_visible": {"value": 26, "kind": "advice", "note": "Search results cut longer titles; keep the whole point in 26 characters.", "source": "https://zhuanlan.zhihu.com/p/2084311904122581309"},
+    "keyword_in_title_first": {"value": 12, "kind": "advice", "note": "Core word in the first 12 characters of the title, and again in the first 100 of the body.", "source": "https://www.admin5.com/article/20260907/16702039.shtml"},
+    "digest_max": {"value": 120, "kind": "limit", "note": "Digest (摘要) box takes 120 characters; search matches the digest too.", "source": "https://www.yunyingpai.com/media/443937.html"},
+    "density_max_pct": {"value": 5, "kind": "advice", "note": "Keyword at 2 to 5 percent of the body; more reads as stuffing.", "source": "https://www.admin5.com/article/20260907/16702039.shtml"},
+    "clickbait": {"kind": "limit", "note": "WeChat treats clickbait titles (exaggeration, false suspense, forced sharing) as cheating and lowers or removes them.", "source": "https://www.admin5.com/article/20260907/16702039.shtml",
+      "words": ["震惊", "惊呆", "速看", "转疯了", "不转不是", "必看", "紧急通知", "刚刚曝光", "99%的人不知道", "看完沉默", "删前速看", "后果自负"]}
+  },
+  "baidu": {
+    "title_max": {"value": 30, "kind": "advice", "note": "Baidu shows about 30 Chinese characters (60 to 65 bytes) of a title; 25 is safe; on phones less.", "source": "https://seofangfa.com/other-note/baidu-title.html"},
+    "title_min": {"value": 8, "kind": "advice", "note": "A title too short to say what the page is about.", "source": "https://www.admin5.com/article/20220922/1020448.shtml"},
+    "description_min": {"value": 30, "kind": "advice", "note": "Baidu's page quality guide suggests a description of about 50 characters.", "source": "https://www.admin5.com/article/20220922/1020448.shtml"},
+    "description_max": {"value": 110, "kind": "advice", "note": "About 110 characters show; the rest is cut.", "source": "https://blog.csdn.net/cdefg198/article/details/6668660"},
+    "title_word_repeat_max": {"value": 2, "kind": "advice", "note": "Do not repeat the same or similar words in a title (keyword stuffing).", "source": "https://www.admin5.com/article/20220922/1020448.shtml"}
+  },
+  "common": {
+    "absolute_words": {"kind": "limit", "note": "Advertising Law art. 9(3) bans 国家级, 最高级, 最佳 and the like in ads; platforms apply it to seeding posts and cut their reach.", "source": "https://www.gov.cn/guoqing/2021-10/29/content_5647620.htm",
+      "words": ["国家级", "最高级", "最佳", "最好", "最强", "最便宜", "最低价", "第一", "唯一", "首个", "首选", "顶级", "极品", "万能", "绝对", "100%", "全网最", "史上最", "销量冠军", "独一无二"]},
+    "medical_words": {"kind": "limit", "note": "Advertising Law art. 17: products that are not medicine may not claim to treat illness.", "source": "https://www.gov.cn/guoqing/2021-10/29/content_5647620.htm",
+      "words": ["治疗", "治愈", "根治", "药到病除", "消炎", "抗癌", "降血压", "降血糖", "无副作用", "立竿见影"]},
+    "offsite_words": {"kind": "limit", "note": "Xiaohongshu's rules on off-platform trading (in force 2025-03-12) ban contact details, other platforms' shops, links and QR codes in notes, comments and profiles; Douyin has the same kind of rule.", "source": "https://finance.sina.com.cn/tech/discovery/2025-03-12/doc-inepkkxi8789428.shtml",
+      "words": ["微信", "vx", "v信", "加v", "wx", "威信", "薇信", "qq", "扣扣", "二维码", "手机号", "淘宝", "拼多多", "私我", "私信我", "主页有链接", "评论区扣"]}
+  }
+}

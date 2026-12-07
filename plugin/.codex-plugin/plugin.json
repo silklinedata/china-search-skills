@@ -1,0 +1,26 @@
+{
+  "name": "china-search",
+  "version": "1.0.0",
+  "description": "Get content found in Xiaohongshu, Douyin, WeChat and Baidu search: free draft and page checks with sourced rules, free Baidu keyword suggestions, and optional live keyword heat and competitor data.",
+  "author": { "name": "Silkline", "url": "https://silklinedata.com" },
+  "homepage": "https://github.com/silklinedata/china-search-skills",
+  "repository": "https://github.com/silklinedata/china-search-skills",
+  "license": "MIT",
+  "keywords": ["seo", "xiaohongshu", "douyin", "wechat", "baidu", "china"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "China Search",
+    "shortDescription": "Search optimisation for Xiaohongshu, Douyin, WeChat and Baidu",
+    "longDescription": "Checks a Xiaohongshu note, a Douyin post, a WeChat article or a web page against each platform's limits and rules before it goes out, finds what people search for, and shows what already ranks. The checks are free and offline; live keyword heat and competitor data are optional.",
+    "developerName": "Silkline",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/silklinedata/china-search-skills",
+    "logo": "./logo.png",
+    "defaultPrompt": [
+      "Check my Xiaohongshu draft in draft.txt for the keyword 防晒霜.",
+      "What do people search on Baidu after 咖啡机?",
+      "Check https://example.com for Baidu."
+    ]
+  }
+}

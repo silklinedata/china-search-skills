@@ -1,0 +1,15 @@
+{
+  "name": "china-search",
+  "owner": { "name": "Silkline" },
+  "metadata": { "description": "Skills for getting content found in Chinese search: Xiaohongshu, Douyin, WeChat and Baidu." },
+  "plugins": [
+    {
+      "name": "china-search",
+      "source": "./plugin",
+      "description": "Free draft and page checks for Xiaohongshu, Douyin, WeChat and Baidu search, free Baidu keyword suggestions, optional live keyword and competitor data.",
+      "version": "1.0.0",
+      "category": "Marketing",
+      "tags": ["seo", "xiaohongshu", "douyin", "wechat", "baidu", "china"]
+    }
+  ]
+}

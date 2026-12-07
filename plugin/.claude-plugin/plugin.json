@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "china-search",
+  "displayName": "China Search",
+  "version": "1.0.0",
+  "description": "Get content found in Xiaohongshu, Douyin, WeChat and Baidu search: free draft and page checks with sourced rules, free Baidu keyword suggestions, and optional live keyword heat and competitor data.",
+  "author": { "name": "Silkline", "url": "https://silklinedata.com" },
+  "homepage": "https://github.com/silklinedata/china-search-skills",
+  "repository": "https://github.com/silklinedata/china-search-skills",
+  "license": "MIT",
+  "keywords": ["seo", "xiaohongshu", "rednote", "douyin", "wechat", "baidu", "china", "marketing", "keywords"],
+  "skills": "./skills/"
+}
