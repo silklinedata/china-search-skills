@@ -1,0 +1,12 @@
+# The workflows pin each action to one commit; this proposes the newer one, in a single pull request a month.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
