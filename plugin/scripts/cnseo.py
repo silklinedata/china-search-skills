@@ -19,7 +19,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 RULES = json.loads((Path(__file__).with_name("rules.json")).read_text(encoding="utf-8"))
-USER_AGENT = "china-search-skills/1.0 (+https://github.com/silklinedata/china-search-skills)"
+USER_AGENT = "china-search-skills/1.0 (+https://silklinedata.com/docs/install)"
 
 _JOINERS = {0x200D, 0xFE0F, 0xFE0E, 0x20E3}
 

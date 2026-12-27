@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Get content found in Xiaohongshu, Douyin, WeChat and Baidu search: free draft and page checks with sourced rules, free Baidu keyword suggestions, and optional live keyword heat and competitor data.",
   "author": { "name": "Silkline", "url": "https://silklinedata.com" },
-  "homepage": "https://github.com/silklinedata/china-search-skills",
+  "homepage": "https://silklinedata.com/docs/install",
   "repository": "https://github.com/silklinedata/china-search-skills",
   "license": "MIT",
   "keywords": ["seo", "xiaohongshu", "douyin", "wechat", "baidu", "china"],
@@ -15,7 +15,7 @@
     "developerName": "Silkline",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
-    "websiteURL": "https://github.com/silklinedata/china-search-skills",
+    "websiteURL": "https://silklinedata.com/docs/install",
     "logo": "./logo.png",
     "defaultPrompt": [
       "Check my Xiaohongshu draft in draft.txt for the keyword 防晒霜.",
