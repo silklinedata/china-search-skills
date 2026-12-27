@@ -44,7 +44,7 @@ Title length, how many put the word in the title, median reads and the ten most 
 
 ## Live data and cost
 
-Steps 2 and 3 use Silkline's API (`SILKLINE_API_KEY`, https://silklinedata.com/keys); nothing is sent that could pass `--max-usd`, and the cost is printed. Without a key, do step 1 and the Baidu suggestions, and say where to get a key.
+Steps 2 and 3 use Silkline Data's API (`SILKLINE_API_KEY`, https://silklinedata.com/keys); nothing is sent that could pass `--max-usd`, and the cost is printed. Without a key, do step 1 and the Baidu suggestions, and say where to get a key.
 
 ## What not to promise
 

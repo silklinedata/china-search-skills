@@ -10,7 +10,7 @@ douyin:      hashtags matching the word with their view and creator counts, and 
 wechat:      WeChat Index autocomplete for the word, and the 30-day WeChat Index for it and its first --trends suggestions.
 baidu:       Baidu's autocomplete, widened with question words (see baidu_suggest.py). Free.
 
-Xiaohongshu, Douyin and WeChat use live data from Silkline (SILKLINE_API_KEY, paid per record); every call is priced
+Xiaohongshu, Douyin and WeChat use live data from Silkline Data (SILKLINE_API_KEY, paid per record); every call is priced
 first and none is sent that could take the total past --max-usd. The cost is printed at the end.
 """
 from __future__ import annotations

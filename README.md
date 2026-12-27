@@ -48,7 +48,7 @@ Platforms change their limits without notice. When a check disagrees with what t
 
 ## Live data, optional
 
-The checks and Baidu suggestions are free and run offline (the Baidu scripts make a few requests to Baidu). Keyword heat and competitor research on Xiaohongshu, Douyin and WeChat need live data. These scripts get it from [Silkline](https://silklinedata.com), which is paid per record:
+The checks and Baidu suggestions are free and run offline (the Baidu scripts make a few requests to Baidu). Keyword heat and competitor research on Xiaohongshu, Douyin and WeChat need live data. These scripts get it from [Silkline Data](https://silklinedata.com), which is paid per record:
 
 ```bash
 export SILKLINE_API_KEY=slk_...        # from https://silklinedata.com/keys
@@ -84,4 +84,4 @@ They do not post, comment, log in or automate any account. They do not promise r
 
 ## License
 
-MIT. Made by [Silkline](https://silklinedata.com).
+MIT. Made by [Silkline Data](https://silklinedata.com).

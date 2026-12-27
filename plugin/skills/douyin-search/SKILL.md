@@ -43,7 +43,7 @@ Title length, how many put the word in the title, common hashtags, median engage
 
 ## Live data and cost
 
-Steps 2 and 3 use Silkline's API (`SILKLINE_API_KEY`, https://silklinedata.com/keys); nothing is sent that could pass `--max-usd`, and the cost is printed. Ten Douyin search results cost at most $0.05; the hashtag lookup with the hot board at most $0.05. Without a key, do step 1 and the Baidu suggestions, and say where to get a key.
+Steps 2 and 3 use Silkline Data's API (`SILKLINE_API_KEY`, https://silklinedata.com/keys); nothing is sent that could pass `--max-usd`, and the cost is printed. Ten Douyin search results cost at most $0.05; the hashtag lookup with the hot board at most $0.05. Without a key, do step 1 and the Baidu suggestions, and say where to get a key.
 
 ## What not to promise
 

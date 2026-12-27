@@ -48,7 +48,7 @@ Python 3.9 以上，只用标准库，不用 `pip install` 任何东西。
 
 ## 实时数据（可选）
 
-检查和百度联想词免费、离线可用（百度那两个脚本会向百度发几次请求）。小红书、抖音、微信的关键词热度和对手分析要实时数据，脚本从 [Silkline](https://silklinedata.com) 取，按条付费：
+检查和百度联想词免费、离线可用（百度那两个脚本会向百度发几次请求）。小红书、抖音、微信的关键词热度和对手分析要实时数据，脚本从 [Silkline Data](https://silklinedata.com) 取，按条付费：
 
 ```bash
 export SILKLINE_API_KEY=slk_...        # 在 https://silklinedata.com/keys 拿
@@ -71,4 +71,4 @@ python3 -m unittest discover tests
 
 ## 许可
 
-MIT。由 [Silkline](https://silklinedata.com) 制作。
+MIT。由 [Silkline Data](https://silklinedata.com) 制作。

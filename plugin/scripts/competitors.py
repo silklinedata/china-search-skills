@@ -5,7 +5,7 @@
 
 Reads the top search results and reports: how long their titles are, how many put the keyword in the title, which
 topics they carry, typical engagement, and the ten with the most engagement (title, numbers, link). --csv writes
-every result. Live data from Silkline (SILKLINE_API_KEY, paid per record); nothing is sent that could pass --max-usd.
+every result. Live data from Silkline Data (SILKLINE_API_KEY, paid per record); nothing is sent that could pass --max-usd.
 """
 from __future__ import annotations
 

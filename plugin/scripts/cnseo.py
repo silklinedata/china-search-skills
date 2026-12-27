@@ -149,14 +149,14 @@ def split_draft(text: str) -> tuple[str, str]:
 # ---- live data ---------------------------------------------------------------------------------------------------
 
 KEY_HELP = (
-    "This step needs live data from Silkline (paid per record). Get a key at https://silklinedata.com/keys, then\n"
+    "This step needs live data from Silkline Data (paid per record). Get a key at https://silklinedata.com/keys, then\n"
     "  export SILKLINE_API_KEY=slk_...\n"
     "Everything else in this repository works without a key."
 )
 
 
 class Silkline:
-    """Calls the Silkline REST API. Each call is priced from the public catalog first; a call whose worst case
+    """Calls the Silkline Data REST API. Each call is priced from the public catalog first; a call whose worst case
     would take the total past max_usd is refused before it is sent."""
 
     def __init__(self, max_usd: float, api: str | None = None, site: str | None = None, key: str | None = None):
@@ -183,7 +183,7 @@ class Silkline:
                     per = max(float(e["price_usd"]) for e in m["events"])
                     pages = -(-limit // m["page_size"]) if m.get("page_size") else 1
                     return max(limit * per, pages * float(m["min_request_usd"]))
-        sys.exit(f"Silkline has no endpoint {endpoint}")
+        sys.exit(f"Silkline Data has no endpoint {endpoint}")
 
     def call(self, endpoint: str, params: dict, limit: int) -> list[dict]:
         worst = self.worst_cost(endpoint, limit)

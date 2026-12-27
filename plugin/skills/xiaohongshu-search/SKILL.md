@@ -43,7 +43,7 @@ Reports the title length the ranking notes use, how many put the word in the tit
 
 ## Live data and cost
 
-Steps 2 and 3 use Silkline's API (paid per record, the key in `SILKLINE_API_KEY`; get one at https://silklinedata.com/keys). Each call is priced from the public catalog first, and none is sent that could take the total past `--max-usd`; the cost is printed at the end. Twenty Xiaohongshu search results cost about $0.02. If there is no key, the script says so and stops: do steps 1 and the free Baidu suggestions, and tell the person where to get a key.
+Steps 2 and 3 use Silkline Data's API (paid per record, the key in `SILKLINE_API_KEY`; get one at https://silklinedata.com/keys). Each call is priced from the public catalog first, and none is sent that could take the total past `--max-usd`; the cost is printed at the end. Twenty Xiaohongshu search results cost about $0.02. If there is no key, the script says so and stops: do steps 1 and the free Baidu suggestions, and tell the person where to get a key.
 
 ## What not to promise
 
